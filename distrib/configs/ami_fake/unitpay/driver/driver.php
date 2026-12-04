@@ -267,6 +267,7 @@ class Unitpay_PaymentSystemDriver extends AMI_PaymentSystemDriver{
     ksort($params);
     unset($params['sign']);
     unset($params['signature']);
+    unset($params[PHP_INT_MAX]);
     array_push($params, $secretKey);
     array_unshift($params, $method);
     return hash('sha256', join('{up}', $params));
