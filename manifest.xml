@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<package id="unitpay.unitpay" version="1.0" manifestVersion="1.0">
+<package id="unitpay.unitpay" version="2.0.2" manifestVersion="1.0">
     <information lang="en">
         <title>U`nitpay</title>
         <description>Unitpay - payment system</description>

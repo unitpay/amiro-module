@@ -6,7 +6,7 @@ class AmiFake_Unitpay_Meta extends AMI_HyperConfig_Meta{
      *
      * @var string
      */
-    protected $version = '1.0';
+    protected $version = '2.0.2';
 
     /**
      * Flag specifying that hypermodule configs can have only one instance per config
